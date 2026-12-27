@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.svg" alt="Nagavalli Kodidasu: Machine Learning, Python and Web Development" width="100%"></p>
+<p align="center"><img src="banner.svg" alt="Nagavalli Kodidasu: Machine Learning, Python and Web Development" width="100%"></p>
 
 ## Hi, I’m Nagavalli 👋
 
@@ -12,7 +12,7 @@ I’m a B.Tech student at Aditya College of Engineering and Technology. I build 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=py,js,ts,html,css,react,nextjs,tailwind,nodejs,express,flask,sklearn,postgres,supabase,git&theme=dark&perline=5" alt="Python, JavaScript, TypeScript, HTML, CSS, React, Next.js, Tailwind CSS, Node.js, Express, Flask, scikit-learn, PostgreSQL, Supabase, Git">
   <br>
-  <img src="assets/pandas.svg" alt="pandas" width="48" height="48">
+  <img src="pandas.svg" alt="pandas" width="48" height="48">
 </p>
 
 ## 🟣 Featured projects
@@ -49,7 +49,7 @@ I’m a B.Tech student at Aditya College of Engineering and Technology. I build 
 
 ## 🟣 GitHub activity
 
-<p align="center"><img src="assets/stats.svg" alt="Public GitHub statistics and contributions by month" width="100%"></p>
+<p align="center"><img src="stats.svg" alt="Public GitHub statistics and contributions by month" width="100%"></p>
 
 The graphic above is generated from GitHub data. The official contribution calendar is on [my GitHub profile](https://github.com/Nagavalli-76).
 
