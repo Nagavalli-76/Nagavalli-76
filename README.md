@@ -1,15 +1,15 @@
 <p align="center"><img src="banner.svg" alt="Nagavalli Kodidasu: Machine Learning, Python and Web Development" width="100%"></p>
 
-## Hi, I’m Nagavalli 👋
+## Hi, I’m Nagavalli 👩🏻‍🎓
 
-I’m a B.Tech student at Aditya College of Engineering and Technology. I build machine learning projects and web applications, mostly with Python and JavaScript.
+I’m a B.Tech AIML student at Aditya College of Engineering and Technology. I Build Machine learning projects and web applications, mostly with Python and JavaScript.
 
-**Currently learning:** SQL with Scrimba  
-**Interested in:** machine learning and full-stack web development
+**Currently learning:** SQL with Scrimba , DSA Problem Solving
+**Interested in:** Machine learning and full-stack web development
 
 ## 🟣 Technical skills
 
-<p align="center">
+<p align="left">
   <img src="https://skillicons.dev/icons?i=py,js,ts,html,css,react,nextjs,tailwind,nodejs,express,flask,sklearn,postgres,supabase,git&theme=dark&perline=5" alt="Python, JavaScript, TypeScript, HTML, CSS, React, Next.js, Tailwind CSS, Node.js, Express, Flask, scikit-learn, PostgreSQL, Supabase, Git">
   <br>
   <img src="pandas.svg" alt="pandas" width="48" height="48">
@@ -55,4 +55,4 @@ The graphic above is generated from GitHub data. The official contribution calen
 
 ## 🟣 Connect with me
 
-[Portfolio](https://kvvn-portfolio.netlify.app) · [LinkedIn](https://www.linkedin.com/in/nagavalli-kodidasu-98384b340) · [Email](mailto:nagavallikodidasu@gmail.com) · [GitHub](https://github.com/Nagavalli-76)
+[Portfolio](https://kvvn-protofolio.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/nagavalli-kodidasu-98384b340) · [Email](mailto:nagavallikodidasu@gmail.com) · [GitHub](https://github.com/Nagavalli-76)
