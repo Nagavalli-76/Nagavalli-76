@@ -9,7 +9,7 @@ I’m a B.Tech AIML student at Aditya College of Engineering and Technology. I B
 
 ## 🟣 Technical skills
 
-<p align="left">
+<p align="center">
   <img src="https://skillicons.dev/icons?i=py,js,ts,html,css,react,nextjs,tailwind,nodejs,express,flask,sklearn,postgres,supabase,git&theme=dark&perline=5" alt="Python, JavaScript, TypeScript, HTML, CSS, React, Next.js, Tailwind CSS, Node.js, Express, Flask, scikit-learn, PostgreSQL, Supabase, Git">
   <br>
   <img src="pandas.svg" alt="pandas" width="48" height="48">
